@@ -1,0 +1,15 @@
+#ifndef INC_PUSHBUTTON_H_
+#define INC_PUSHBUTTON_H_
+
+typedef enum {
+	BUTTON_GPIO_LOW, BUTTON_GPIO_HIGH,
+} BUTTON_GPIO_STATE;
+
+typedef enum {
+	BUTTON_STATE_RISING_EDGE, BUTTON_STATE_FALLING_EDGE, BUTTON_STATE_HELD, BUTTON_STATE_RELEASED,
+} BUTTON_STATE_ENUM;
+
+void HandlePushbutton();
+void DebugPushbuttonStates();
+
+#endif /* INC_PUSHBUTTON_H_ */
